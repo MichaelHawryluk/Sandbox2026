@@ -3,37 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Portfolio - Software Developer - UX & UI Focused - AI Based</title>
     <link rel="stylesheet" href="styles.css">
-    <title>My Portfolio</title>
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Michael Hawryluk</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="about">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Mike</h1>
+            <p class="hero-subtitle">Full Stack Developer | Creative Problem Solver</p>
+            <button class="cta-button">View My Work</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
             <h2>About Me</h2>
-            <p>This is a brief introduction about me.</p>
-        </section>
-        <section id="projects">
-            <h2>My Projects</h2>
-            <p>Details about my projects will be showcased here.</p>
-        </section>
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Contact details will go here.</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 Michael Hawryluk</p>
+            <div class="about-content">
+                <p>My passion for technology and programming comes from a deep curiosity about how digital tools shape the way people interact with the world. I have always been fascinated not only by how software works under the hood, but also by how people experience it. This curiosity naturally led me toward a strong interest in user experience (UX) and user interface (UI) design, where technical problem-solving meets human-centered thinking.
+
+For me, programming is more than writing functional code—it is about building experiences. A well-designed application should feel intuitive, efficient, and even enjoyable to use. This belief drives me to approach development with the user in mind from the very beginning. Whether I am structuring front-end components, designing layouts, or refining interactions, I focus on clarity, accessibility, and responsiveness so that technology works seamlessly for the people using it.
+
+My background in technology and hands-on technical fields has also shaped the way I think about software. Working with physical systems has taught me the importance of reliability, usability, and thoughtful design. These same principles translate directly into digital environments: the best tools are the ones that feel natural, remove friction, and help users accomplish their goals with minimal effort.
+
+UX and UI design represent the intersection of creativity and engineering that excites me most. I enjoy thinking through how visual hierarchy, layout, motion, and feedback guide users through an interface. Small details—such as spacing, color, transitions, and interaction patterns—can dramatically influence how intuitive and satisfying an application feels. I find it rewarding to iterate on these details until the experience feels smooth and purposeful.
+
+Programming gives me the ability to bring these ideas to life. By combining design principles with modern development tools, I can transform concepts into functional, interactive products. Each project becomes an opportunity to improve usability, refine the interface, and create technology that feels both powerful and approachable.
+
+Ultimately, my goal is to build software that people genuinely enjoy using. Technology should empower users rather than frustrate them, and thoughtful UX and UI design play a critical role in achieving that. By continuing to grow as both a developer and a designer, I hope to contribute to creating digital experiences that are intuitive, elegant, and meaningful.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <h3>Visual AI Platform</h3>
+                    <p>Brief description of your project and technologies used.</p>
+                    <div class="project-tags">
+                        <span class="tag">Technology</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML/CSS</li>
+                        <li>JavaScript</li>
+                        <li>React</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <ul>
+                        <li>Node.js</li>
+                        <li>Python</li>
+                        <li>Databases</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>Docker</li>
+                        <li>CI/CD</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com" class="contact-link">Email</a>
+                <a href="https://github.com" class="contact-link">GitHub</a>
+                <a href="https://linkedin.com" class="contact-link">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Michael Hawryluk. All rights reserved.</p>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
